@@ -1,6 +1,7 @@
-#### *Hey there, I'm Prateet!* 
-*Software Engineer | Go & TypeScript*
+#### *Hey there, I'm Prateet!*
 
-*I’m focused on Backend Engineering, Systems & Infrastructure. I primarily work with Go & TypeScript, along with experience building full-stack applications.*
+*Software Engineer | Backend, Systems & AI Engineering*
 
-*Curious about low-level systems & always exploring how things work under the hood.*
+*I'm focused on backend and systems engineering, with experience building full-stack and AI powered applications. I primarily work with **Go, TypeScript & Python**.*
+
+*Curious about low level systems and always exploring how things work under the hood.*
