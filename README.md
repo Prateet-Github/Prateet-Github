@@ -2,6 +2,6 @@
 
 *Software Engineer | Backend, Systems & AI Engineering*
 
-*I'm focused on backend and systems engineering, with experience building full-stack and AI powered applications. I primarily work with **Go, TypeScript & Python**.*
+*I build backend systems, full-stack applications & AI-powered products, primarily using Go, TypeScript & Python.*
 
-*Curious about low level systems and always exploring how things work under the hood.*
+*I'm particularly interested in distributed systems, system design & understanding how things work under the hood and building software that scales.*
